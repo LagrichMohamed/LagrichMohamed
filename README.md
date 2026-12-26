@@ -1,73 +1,31 @@
-<div align="center">
-  <h1>Mohamed Lagrich</h1>
-  <p>Full Stack Web Developer | Game Developer</p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="scene-night.svg">
+  <img src="scene-day.svg" width="100%" alt="Pixel-art scene: Mohamed fishing off a pier in Casablanca, laptop beside him. He reels in another bug, then some legacy code, then a golden fish labelled “shipped it!”">
+</picture>
 
-## About
-Building web applications and interactive experiences with modern technologies. Focused on performance, clean animations, and intuitive interfaces.
+I'm a full-stack developer in Casablanca. By day I build websites, back-offices and APIs at a web agency, mostly in PHP and Laravel. After hours I make Android apps, open-source tools and a Unity game. When the laptop is closed, I'm probably fishing.
 
-## Tech Stack
+## Catch log
 
-### 🎨 Frontend
-<div style="display: flex; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=react" alt="react" title="React"/>
-  <img src="https://skillicons.dev/icons?i=js" alt="javascript" title="JavaScript"/>
-  <img src="https://skillicons.dev/icons?i=ts" alt="typescript" title="TypeScript"/>
-  <img src="https://skillicons.dev/icons?i=html" alt="html" title="HTML5"/>
-  <img src="https://skillicons.dev/icons?i=css" alt="css" title="CSS3"/>
-  <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" title="Tailwind CSS"/>
-</div>
+| Caught | What it is | See it |
+| :-- | :-- | :-- |
+| **Morocco Business Kit** | Laravel package that checks Moroccan ICE and RIB numbers and calculates TVA. AI agents can use it too, through MCP. | [Code](https://github.com/LagrichMohamed/morocco-business-kit) · [Demo](https://graceful-mediumspringgreen-squirrel-71.hostingersite.com/) · [Packagist](https://packagist.org/packages/lagrichmohamed/morocco-business-kit) |
+| **DayLedger** | Expense tracker for Android, in French, English and Arabic. Your data stays on your phone. | [Google Play](https://play.google.com/store/apps/details?id=com.ayshaallal.dayledger) |
+| **Streak Counter** | Habit tracker for Android that forgives one missed day a week. | [Google Play](https://play.google.com/store/apps/details?id=com.streak.counter) |
+| **BG Remover** | Removes image backgrounds in the browser. Nothing is uploaded. | [Code](https://github.com/LagrichMohamed/BG-Remover) · [Try it](https://removebg-mu-ten.vercel.app) |
+| **Convert It** | Converts images, audio and video in the browser, with FFmpeg on WebAssembly. | [Code](https://github.com/LagrichMohamed/Convert-It) · [Try it](https://convert-it-lagrich.vercel.app) |
+| **Image to Text** | Pulls editable text out of images, in the browser. | [Code](https://github.com/LagrichMohamed/Image-To-Text-Extractor) · [Try it](https://image-to-text-extractor-delta.vercel.app) |
 
-### ⚡ Backend
-<div style="display: flex; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" title="Node.js"/>
-  <img src="https://skillicons.dev/icons?i=php" alt="php" title="PHP"/>
-  <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" title="Laravel"/>
-  <img src="https://skillicons.dev/icons?i=express" alt="express" title="Express.js"/>
-</div>
+**Still on the line:** my first game, a dark top-down shooter for Android, made in Unity.
 
-### 💾 Database
-<div style="display: flex; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" title="MySQL"/>
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" title="MongoDB"/>
-</div>
+## Tackle box
 
-### 🎮 Game Development
-<div style="display: flex; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=cs" alt="csharp" title="C#"/>
-  <img src="https://skillicons.dev/icons?i=unity" alt="unity" title="Unity"/>
-  <img src="https://skillicons.dev/icons?i=dotnet" alt="dotnet" title=".NET"/>
-</div>
+- **Every day:** PHP, Laravel, Filament, WordPress, MySQL, JavaScript
+- **For my own projects:** TypeScript, React, Next.js, React Native, Tailwind CSS
+- **For the game:** C#, Unity
 
-### 🛠 Tools
-<div style="display: flex; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=git" alt="git" title="Git"/>
-  <img src="https://skillicons.dev/icons?i=npm" alt="npm" title="npm"/>
-  <img src="https://skillicons.dev/icons?i=wasm" alt="webassembly" title="WebAssembly"/>
-</div>
+## Come say hi
 
-## Experience
+[Portfolio](https://portfolio-lagrich-mohamed.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-lagrich/) · [Email](mailto:lagrich.mohamed@outlook.com)
 
-- 🚀 Creating responsive web applications
-- 💻 Developing backend solutions
-- 🎨 Crafting smooth UI animations
-- 🎮 Building game prototypes
-- 🔧 Optimizing application performance
-- 🌐 Integrating APIs and databases
-
-## Connect
-
-<div style="display: flex; gap: 10px;">
-  <a href="https://www.fiverr.com/kayansksama">
-    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohamed-lagrich/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:lagrich.mohamed@outlook.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
-  </a>
-</div>
-
-## Currently
-Working on web and game development projects, with a focus on performance and user experience.
+<sub>The scene is drawn by [a small script](make-scene.js). Switch GitHub between light and dark mode to change the time of day.</sub>
