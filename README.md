@@ -9,7 +9,7 @@ I'm a full-stack developer in Casablanca. By day I build websites, back-offices 
 
 | Caught | What it is | See it |
 | :-- | :-- | :-- |
-| **Morocco Business Kit** | Laravel package that checks Moroccan ICE and RIB numbers and calculates TVA. AI agents can use it too, through MCP. | [Code](https://github.com/LagrichMohamed/morocco-business-kit) · [Demo](https://graceful-mediumspringgreen-squirrel-71.hostingersite.com/) · [Packagist](https://packagist.org/packages/lagrichmohamed/morocco-business-kit) |
+| **Morocco Business Kit** | Laravel package that checks Moroccan ICE and RIB numbers and calculates TVA. AI agents can use it too, through MCP. | [Code](https://github.com/LagrichMohamed/morocco-business-kit) · [Demo](https://morocco-business-kit.lagrichmohamed.dev/) · [Packagist](https://packagist.org/packages/lagrichmohamed/morocco-business-kit) |
 | **DayLedger** | Expense tracker for Android, in French, English and Arabic. Your data stays on your phone. | [Google Play](https://play.google.com/store/apps/details?id=com.ayshaallal.dayledger) |
 | **Streak Counter** | Habit tracker for Android that forgives one missed day a week. | [Google Play](https://play.google.com/store/apps/details?id=com.streak.counter) |
 | **BG Remover** | Removes image backgrounds in the browser. Nothing is uploaded. | [Code](https://github.com/LagrichMohamed/BG-Remover) · [Try it](https://removebg-mu-ten.vercel.app) |
@@ -26,6 +26,6 @@ I'm a full-stack developer in Casablanca. By day I build websites, back-offices 
 
 ## Come say hi
 
-[Portfolio](https://portfolio-lagrich-mohamed.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-lagrich/) · [Email](mailto:lagrich.mohamed@outlook.com)
+[Portfolio](https://www.lagrichmohamed.dev) · [LinkedIn](https://www.linkedin.com/in/mohamed-lagrich/) · [Email](mailto:lagrich.mohamed@outlook.com)
 
 <sub>The scene is drawn by [a small script](make-scene.js). Switch GitHub between light and dark mode to change the time of day.</sub>
